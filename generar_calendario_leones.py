@@ -86,7 +86,7 @@ JUEGOS = [
     ("2026-12-17", "Navegantes del Magallanes", "VISITA", "19:00", "Venevisión, 1Baseball, ByM Sport, BeisbolPlay"),
     ("2026-12-18", "Tigres de Aragua",          "VISITA", "19:00", "Venevisión, BeisbolPlay"),
     ("2026-12-19", "Cardenales de Lara",        "VISITA", "20:00", "IVC, BeisbolPlay"),
-    ("2026-12-20", "Cardenales de Lara",        "VISITA", "13:00", "Venevisión, BeisbolPlay"),
+    ("2026-12-20", "Cardenales de Lara",        "VISITA", "14:00", "Venevisión, BeisbolPlay"),
     ("2026-12-21", "Tigres de Aragua",          "VISITA", "19:00", "Meridiano TV, BeisbolPlay"),
     ("2026-12-22", "Tiburones de La Guaira",    "VISITA", "19:00", "ByM Sport, BeisbolPlay"),
     ("2026-12-26", "Águilas del Zulia",         "VISITA", "20:00", "IVC, BeisbolPlay"),
